@@ -1,0 +1,32 @@
+<service>
+	<id>discorddmbot.exe</id>
+	<name>Discord DM Bot</name>
+	<description>Discord bot that DMs members by role via /dmmembers command</description>
+	<executable>C:\Program Files\nodejs\node.exe</executable>
+	<argument>C:\Users\DELL\Desktop\Dc2\node_modules\node-windows\lib\wrapper.js</argument>
+	<argument>--file</argument>
+	<argument>C:\Users\DELL\Desktop\Dc2\index.js</argument>
+	<argument>--scriptoptions=</argument>
+	<argument>--log</argument>
+	<argument>Discord DM Bot wrapper</argument>
+	<argument>--grow</argument>
+	<argument>0.5</argument>
+	<argument>--wait</argument>
+	<argument>2</argument>
+	<argument>--maxrestarts</argument>
+	<argument>100</argument>
+	<argument>--abortonerror</argument>
+	<argument>n</argument>
+	<argument>--stopparentfirst</argument>
+	<argument>undefined</argument>
+	<logmode>rotate</logmode>
+	<stoptimeout>30sec</stoptimeout>
+	<env name="DISCORD_BOT_TOKEN" value="REPLACE_WITH_YOUR_BOT_TOKEN"/>
+	<env name="DISCORD_AUTHORIZED_USER_ID" value="REPLACE_WITH_YOUR_USER_ID"/>
+	<serviceaccount>
+		<domain>DESKTOP-M27N8PC</domain>
+		<user>LocalSystem</user>
+		<password></password>
+	</serviceaccount>
+	<workingdirectory>C:\Users\DELL\Desktop\Dc2</workingdirectory>
+</service>
