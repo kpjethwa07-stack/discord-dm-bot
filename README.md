@@ -3,6 +3,7 @@
   <img src="https://img.shields.io/badge/Discord.js-v14-5865F2?logo=discord&logoColor=white" alt="Discord.js">
   <img src="https://img.shields.io/badge/license-MIT-blue" alt="License">
   <img src="https://img.shields.io/badge/platform-Windows%20Service-0078D4?logo=windows&logoColor=white" alt="Windows">
+  <img src="https://img.shields.io/badge/made%20by-Kaushal%20Jethwa-ff69b4" alt="Kaushal Jethwa">
 </p>
 
 <h1 align="center">
@@ -163,5 +164,5 @@ Dc2/
 <hr>
 
 <p align="center">
-  <sub>Built with ❤️ using discord.js · Node.js · node-windows</sub>
+  <sub>Built with ❤️ by <b>Kaushal Jethwa</b> · discord.js · Node.js · node-windows</sub>
 </p>
